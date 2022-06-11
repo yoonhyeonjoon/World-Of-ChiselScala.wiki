@@ -1,0 +1,1 @@
+[databricks/scala-style-guide: Databricks Scala Coding Style Guide (github.com)](https://github.com/databricks/scala-style-guide)
